@@ -8,8 +8,8 @@ then run `tools/sync_engines.sh` and update this table.
 | --- | --- | --- | --- |
 | `good-idea/` | KallumS/Good-Idea | 9d190d1 | gi_theory.lua, gi_idea.lua |
 | `midi-catalogue/` | KallumS/Midi-Catalogue | 950ec3f | mc_theory.lua, mc_orchestra.lua, mc_catalogue.lua |
-| `midi-suggester/` | KallumS/Midi-Suggester | 7514bb4 | ms_theory.lua, ms_read.lua, ms_harmony.lua, ms_melody.lua |
-| `midi-variator/` | KallumS/Midi-Variator | 4ebc0ae | mv_theory.lua, mv_vary.lua |
+| `midi-suggester/` | KallumS/Midi-Suggester | eff34ba | ms_theory.lua, ms_read.lua, ms_harmony.lua, ms_melody.lua |
+| `midi-variator/` | KallumS/Midi-Variator | d57d7de | mv_theory.lua, mv_vary.lua |
 | `starting-blocks/` | KallumS/Starting-Blocks-Notation | 967a48f | sb_engine.lua |
 
 Also vendored: `Source/Core/ScaleModel.h` from KallumS/ScaleView at `084120c`
@@ -32,3 +32,6 @@ commits in the table). Each is byte-identical to its source, and each names
 427,776 voicings exactly as Pro 1.3.0 does. Noterator's own Blocks behaviour
 is untouched: a chord inserted from Blocks still records its root (0046).
 
+
+**24 December 2026:** Midi Suggester and Midi Variator again: both find chords
+and keys with Kalibre's finder now, as `ChordFinder.*` does here (0059).
