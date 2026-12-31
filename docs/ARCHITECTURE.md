@@ -128,7 +128,7 @@ reasoning and what it costs; this page is the map.
 | --- | --- |
 | `Engines/good-idea`, `midi-catalogue`, `midi-suggester`, `midi-variator`, `starting-blocks` | The engines, at the commits in [`Engines/VENDORED.md`](../Engines/VENDORED.md) |
 | `Source/Core/ScaleModel.h` | ScaleView's scales, spelling and chord naming |
-| `Detect.cpp` key finder | Midi Suggester's `detectKey`, weights as they stand |
+| `ChordFinder.*` | Kalibre's chord and key finder, but for its namespace (0059) |
 | `AutoCC.cpp` | AutoCC.jsfx's presets and envelope |
 | `Engrave.cpp` rules | Starting Blocks Notation's engraver, ported and grown |
 | `Theme.*` | The house colour scheme |
