@@ -62,6 +62,8 @@ refers to them by number: "(decision 0006)".
 | [0057](0057-clear-all-notes.md) | Clear All takes every note out | Accepted |
 | [0058](0058-autocc-follows-lorne-balfe.md) | AutoCC's curves follow Lorne Balfe's, as AutoCC 1.3 does | Accepted |
 | [0059](0059-chords-and-keys-by-kalibres-finder.md) | Chords and keys found by Kalibre's finder | Accepted |
+| [0060](0060-files-whole-or-not-at-all.md) | Files keep what the score has, and are written whole or not at all | Accepted |
+| [0061](0061-vary-notes-by-the-bars-not-the-clicks.md) | Vary Notes goes by the bars chosen, not the order they were clicked | Accepted |
 
 0026-0032 are Miderator's (KallumS/Miderator, Noterator with a piano roll),
 which shares this music code; the two apps number their decisions in one

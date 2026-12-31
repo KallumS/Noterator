@@ -6,7 +6,7 @@ then run `tools/sync_engines.sh` and update this table.
 
 | Folder | Repository | Commit | Files |
 | --- | --- | --- | --- |
-| `good-idea/` | KallumS/Good-Idea | 9d190d1 | gi_theory.lua, gi_idea.lua |
+| `good-idea/` | KallumS/Good-Idea | 26330bf | gi_theory.lua, gi_idea.lua |
 | `midi-catalogue/` | KallumS/Midi-Catalogue | 950ec3f | mc_theory.lua, mc_orchestra.lua, mc_catalogue.lua |
 | `midi-suggester/` | KallumS/Midi-Suggester | bdc3842 | ms_theory.lua, ms_read.lua, ms_harmony.lua, ms_melody.lua |
 | `midi-variator/` | KallumS/Midi-Variator | d57d7de | mv_theory.lua, mv_vary.lua |
@@ -43,6 +43,11 @@ way in every key, and a five- or six-note scale's 3rd and 5th are its own.
 and `mv_theory.lua` are Midi Suggester's and Midi Variator's (their branches
 `claude/scaleview-chord-fixes`), whose scales all have seven notes, so only
 0015 changes anything there.
+
+**29 December 2026:** `gi_idea.lua` is Good Idea's `26330bf` (its decision
+0033): a note lets go before the same pitch comes again, the same drum twice at
+once is one stroke, and bars under a quarter note (3/16, 1/8) are their own
+length. An idea number gives the same music otherwise.
 
 **30 December 2026:** `ms_read.lua` is Midi Suggester `a79fddd` (its branch
 `claude/review-fixes`): on Auto, a selection that strikes some chords and breaks
