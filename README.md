@@ -120,7 +120,7 @@ keeps working for every future version.
 | Several instruments | **Cmd**-click names to add or take away one; **Shift**-click to choose every one in between; **Cmd+A** chooses every instrument (press it again for every note too). An idea goes to the instruments chosen, a single melody to the first chosen |
 | Bars here and there | **Cmd**-click (or Cmd-drag) bars to add them to the chosen bars; each block is filled on its own |
 | Vary Notes | **Put it**: **After the Selection** (the original stays) or **In Place of the Selection** (the variation replaces it) |
-| Blocks | **Blocks** tab: choose a kind, click a degree to see and hear it, **Insert** at the cursor |
+| Blocks | **Blocks** tab: choose a kind, click a degree to see and hear it, **Insert** at the cursor; with the direction on Random, **Shuffle** for another order |
 | Write notes | **N** for note input, then click the staff, type **A-G**, or play a MIDI keyboard |
 | Note values | **1-7** (5 is a quarter, 6 a half, 4 an eighth), **.** dot, **T** triplet, **0** rest |
 | Add to a chord | **Shift** + letter, or Shift-click |
