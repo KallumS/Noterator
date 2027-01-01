@@ -21,3 +21,4 @@ broken and was not.
 | [2026-10-21](2026-10-21-vary-voicing-clear.md) | Vary Notes after or in place of the selection (0055), Voicing starting on Any (0056), Clear All (0057). |
 | [2026-11-01](2026-11-01-merge-mended.md) | What the last merge of `main` undid put back: 0054's menu wording, 0049-0057 in the docs; AutoCC 1.3's decision renumbered 0058. |
 | [2026-12-29](2026-12-29-review-fixes.md) | An outside review's six findings fixed: safe exports, Vary Notes by the bars, MIDI files (0060, 0061); Apple's synth given all its outputs. Both apps. |
+| [2027-01-01](2027-01-01-engine-from-starting-blocks.md) | The Blocks engine copied from Starting Blocks, where it is edited, and a check that Random still varies. Both apps. |
